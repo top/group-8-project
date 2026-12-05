@@ -1,0 +1,120 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  69%|██████▉   | 214/310 [00:00<00:00, 2137.94it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 2058.44it/s]
+/mnt/ssd/mia5150/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+[llm] Qwen/Qwen3-0.6B-Base shots=0 seed=None verbalizers pos=[6785, 30487, 35490, 43903] neg=[8225, 38489, 42224, 50857]
+[llm] calibration: n=1000 acc=0.8280 cov_mean=0.9184 cov_min=0.7868 top1_is_label=1.000 mean_lat=90.7ms
+[llm] eval: n=872 acc=0.8933 cov_mean=0.9181 cov_min=0.8408 top1_is_label=1.000 mean_lat=90.7ms
+[llm] wrote /mnt/ssd/mia5150/results/llm_0shot-plain_qwen3-0.6b-base.csv
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  68%|██████▊   | 212/310 [00:00<00:00, 2113.52it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 2054.34it/s]
+/mnt/ssd/mia5150/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+[llm] Qwen/Qwen3-0.6B-Base shots=4 seed=13 verbalizers pos=[6785, 30487, 35490, 43903] neg=[8225, 38489, 42224, 50857]
+[llm] calibration: n=1000 acc=0.8730 cov_mean=0.9794 cov_min=0.4666 top1_is_label=0.999 mean_lat=91.4ms
+[llm] eval: n=872 acc=0.9060 cov_mean=0.9707 cov_min=0.7124 top1_is_label=1.000 mean_lat=91.5ms
+[llm] wrote /mnt/ssd/mia5150/results/llm_4shot-plain_seed13_qwen3-0.6b-base.csv
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  68%|██████▊   | 210/310 [00:00<00:00, 2077.30it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 2021.97it/s]
+/mnt/ssd/mia5150/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+[llm] Qwen/Qwen3-0.6B-Base shots=4 seed=42 verbalizers pos=[6785, 30487, 35490, 43903] neg=[8225, 38489, 42224, 50857]
+[llm] calibration: n=1000 acc=0.8910 cov_mean=0.9696 cov_min=0.2914 top1_is_label=0.997 mean_lat=93.1ms
+[llm] eval: n=872 acc=0.9266 cov_mean=0.9655 cov_min=0.6842 top1_is_label=1.000 mean_lat=92.0ms
+[llm] wrote /mnt/ssd/mia5150/results/llm_4shot-plain_seed42_qwen3-0.6b-base.csv
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  72%|███████▏  | 223/310 [00:00<00:00, 2226.31it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 2147.37it/s]
+/mnt/ssd/mia5150/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+[llm] Qwen/Qwen3-0.6B-Base shots=4 seed=2026 verbalizers pos=[6785, 30487, 35490, 43903] neg=[8225, 38489, 42224, 50857]
+[llm] calibration: n=1000 acc=0.8930 cov_mean=0.9810 cov_min=0.4191 top1_is_label=0.999 mean_lat=90.1ms
+[llm] eval: n=872 acc=0.9220 cov_mean=0.9772 cov_min=0.6819 top1_is_label=1.000 mean_lat=91.1ms
+[llm] wrote /mnt/ssd/mia5150/results/llm_4shot-plain_seed2026_qwen3-0.6b-base.csv
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  68%|██████▊   | 212/311 [00:00<00:00, 2111.46it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2046.78it/s]
+/mnt/ssd/mia5150/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+[llm] Qwen/Qwen3-0.6B shots=0 seed=None verbalizers pos=[6785, 30487, 35490, 43903] neg=[8225, 38489, 42224, 50857]
+[llm] calibration: n=1000 acc=0.5100 cov_mean=0.5035 cov_min=0.0089 top1_is_label=0.679 mean_lat=122.2ms
+[llm] eval: n=872 acc=0.5149 cov_mean=0.5220 cov_min=0.0393 top1_is_label=0.757 mean_lat=89.2ms
+[llm] wrote /mnt/ssd/mia5150/results/llm_0shot-plain.csv
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  70%|███████   | 218/311 [00:00<00:00, 2175.56it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2130.74it/s]
+/mnt/ssd/mia5150/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+[llm] Qwen/Qwen3-0.6B shots=4 seed=13 verbalizers pos=[6785, 30487, 35490, 43903] neg=[8225, 38489, 42224, 50857]
+[llm] calibration: n=1000 acc=0.8730 cov_mean=0.9990 cov_min=0.9859 top1_is_label=1.000 mean_lat=90.8ms
+[llm] eval: n=872 acc=0.8819 cov_mean=0.9990 cov_min=0.9947 top1_is_label=1.000 mean_lat=91.1ms
+[llm] wrote /mnt/ssd/mia5150/results/llm_4shot-plain_seed13.csv
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  73%|███████▎  | 226/311 [00:00<00:00, 2256.22it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2115.73it/s]
+/mnt/ssd/mia5150/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+[llm] Qwen/Qwen3-0.6B shots=4 seed=42 verbalizers pos=[6785, 30487, 35490, 43903] neg=[8225, 38489, 42224, 50857]
+[llm] calibration: n=1000 acc=0.8510 cov_mean=0.9985 cov_min=0.9075 top1_is_label=1.000 mean_lat=92.9ms
+[llm] eval: n=872 acc=0.7729 cov_mean=0.9991 cov_min=0.9917 top1_is_label=1.000 mean_lat=96.1ms
+[llm] wrote /mnt/ssd/mia5150/results/llm_4shot-plain_seed42.csv
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  67%|██████▋   | 208/311 [00:00<00:00, 2058.17it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2027.98it/s]
+/mnt/ssd/mia5150/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+[llm] Qwen/Qwen3-0.6B shots=4 seed=2026 verbalizers pos=[6785, 30487, 35490, 43903] neg=[8225, 38489, 42224, 50857]
+[llm] calibration: n=1000 acc=0.8760 cov_mean=0.9988 cov_min=0.9874 top1_is_label=1.000 mean_lat=89.2ms
+[llm] eval: n=872 acc=0.8475 cov_mean=0.9979 cov_min=0.9839 top1_is_label=1.000 mean_lat=89.7ms
+[llm] wrote /mnt/ssd/mia5150/results/llm_4shot-plain_seed2026.csv
